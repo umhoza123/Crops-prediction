@@ -3,7 +3,7 @@ import numpy as np
 import streamlit as st
 
 # Load the trained model
-with open(r'C:\Users\Rachel\Desktop\123\saving.pkl', 'rb') as f:
+with open('Save.pkl', 'rb') as f:
     model = pickle.load(f)
 
 # App title and description
@@ -23,3 +23,4 @@ if st.button("Predict"):
     data = np.array([[N, P, K, temp, hum, rain]])
     pred = model.predict(data)
     st.success(f"🌱 Predicted Crop: **{pred[0]}**")
+
